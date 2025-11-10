@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><title>Ruota della Fortuna - Multiplayer</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div id="app">
+<h1>Ruota della Fortuna (Prototipo)</h1>
+<div id="nicknameDiv">
+  <input id="nickname" placeholder="Inserisci nickname" />
+  <button id="setNickname">Conferma</button>
+</div>
+<div id="lobby" style="display:none;">
+  <button id="create">Crea stanza</button>
+  <input id="roomInput" placeholder="Codice stanza" />
+  <button id="join">Unisciti</button>
+  <div id="roomInfo"></div>
+</div>
+<div id="game" style="display:none;">
+  <div id="status"></div>
+  <div id="masked" class="masked"></div>
+  <div id="wheelArea">
+    <button id="spin">Gira la ruota</button>
+    <div id="wheelResult"></div>
+  </div>
+  <div id="controls">
+    <input id="letter" maxlength="1" placeholder="Lettera" />
+    <button id="guessLetter">Indovina lettera</button>
+    <input id="wholeGuess" placeholder="Prova la parola" />
+    <button id="guessWord">Prova parola</button>
+  </div>
+  <div id="scores"></div>
+</div>
+</div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
